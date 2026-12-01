@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-24T02:20:24.000Z",
+  "generatedAt": "2026-12-01T05:43:18.000Z",
   "categories": [
     "Games",
     "Learn",
@@ -66,6 +66,18 @@
       "icon": "https://drawspace.beanroti.com/favicon.svg",
       "source": "worker",
       "service": "drawspace",
+      "up": true
+    },
+    {
+      "host": "fire.beanroti.com",
+      "url": "https://fire.beanroti.com/",
+      "name": "FIRE Tools",
+      "description": "Calculators for financial independence: FIRE number, time to FI, Coast FIRE and withdrawals.",
+      "category": "Personal",
+      "signIn": false,
+      "icon": "https://fire.beanroti.com/favicon.svg",
+      "source": "github-pages",
+      "service": "socheek-del/fire",
       "up": true
     },
     {

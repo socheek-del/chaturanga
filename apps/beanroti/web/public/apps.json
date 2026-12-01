@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:57:02.000Z",
+  "generatedAt": "2026-12-01T08:30:00.000Z",
   "categories": [
     "Games",
     "Learn",
@@ -258,6 +258,18 @@
       "icon": "https://kr-chess.beanroti.com/favicon.svg",
       "source": "worker",
       "service": "janggi",
+      "up": true
+    },
+    {
+      "host": "life.beanroti.com",
+      "url": "https://life.beanroti.com/",
+      "name": "Life",
+      "description": "A lifetime tracker: your life in weeks, decades and energy, with chapters, notes and countdowns.",
+      "category": "Personal",
+      "signIn": true,
+      "icon": "https://life.beanroti.com/favicon.svg",
+      "source": "github-pages",
+      "service": "socheek-del/life",
       "up": true
     },
     {

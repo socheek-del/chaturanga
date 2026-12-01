@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:43:18.000Z",
+  "generatedAt": "2026-12-01T05:57:02.000Z",
   "categories": [
     "Games",
     "Learn",
@@ -8,6 +8,18 @@
     "Other"
   ],
   "apps": [
+    {
+      "host": "acedrex.beanroti.com",
+      "url": "https://acedrex.beanroti.com/",
+      "name": "Grande Acedrex",
+      "description": "Alfonso X's 12 by 12 medieval chess, against the computer or a friend.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://acedrex.beanroti.com/icon-192.png",
+      "source": "melon",
+      "service": "acedrex",
+      "up": true
+    },
     {
       "host": "anki.beanroti.com",
       "url": "https://anki.beanroti.com/",
@@ -33,6 +45,30 @@
       "up": true
     },
     {
+      "host": "chaturaji.beanroti.com",
+      "url": "https://chaturaji.beanroti.com/",
+      "name": "Chaturaji",
+      "description": "The historic four-player dice game, around one board or with bots.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://chaturaji.beanroti.com/favicon.svg",
+      "source": "melon",
+      "service": "chaturaji",
+      "up": true
+    },
+    {
+      "host": "chaturanga.beanroti.com",
+      "url": "https://chaturanga.beanroti.com/",
+      "name": "Chaturanga",
+      "description": "The two-player Indian ancestor of chess, against the computer or a friend.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://chaturanga.beanroti.com/icon-192.png",
+      "source": "melon",
+      "service": "chaturanga",
+      "up": true
+    },
+    {
       "host": "chess.beanroti.com",
       "url": "https://chess.beanroti.com/",
       "name": "Chess",
@@ -45,6 +81,18 @@
       "up": true
     },
     {
+      "host": "chu-shogi.beanroti.com",
+      "url": "https://chu-shogi.beanroti.com/",
+      "name": "Chu Shogi",
+      "description": "Japanese chess on a 12 by 12 board, with lessons.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://chu-shogi.beanroti.com/favicon.svg",
+      "source": "melon",
+      "service": "chu-shogi",
+      "up": true
+    },
+    {
       "host": "cn-chess.beanroti.com",
       "url": "https://cn-chess.beanroti.com/",
       "name": "Xiangqi",
@@ -54,6 +102,42 @@
       "icon": "https://cn-chess.beanroti.com/favicon.svg",
       "source": "worker",
       "service": "xiangqi",
+      "up": true
+    },
+    {
+      "host": "congo.beanroti.com",
+      "url": "https://congo.beanroti.com/",
+      "name": "Congo",
+      "description": "Chess of the river: lions, crocodiles and a drowning river.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://congo.beanroti.com/favicon.svg",
+      "source": "melon",
+      "service": "congo",
+      "up": true
+    },
+    {
+      "host": "courier.beanroti.com",
+      "url": "https://courier.beanroti.com/",
+      "name": "Courier Chess",
+      "description": "The medieval German game on a 12 by 8 board, with lessons.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://courier.beanroti.com/icon-192.png",
+      "source": "melon",
+      "service": "courier",
+      "up": true
+    },
+    {
+      "host": "crazyhouse.beanroti.com",
+      "url": "https://crazyhouse.beanroti.com/",
+      "name": "Crazyhouse",
+      "description": "Chess where captured pieces come back into play.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://crazyhouse.beanroti.com/favicon.svg",
+      "source": "melon",
+      "service": "crazyhouse",
       "up": true
     },
     {
@@ -81,6 +165,66 @@
       "up": true
     },
     {
+      "host": "fortress.beanroti.com",
+      "url": "https://fortress.beanroti.com/",
+      "name": "Fortress Chess",
+      "description": "Four players in two allied pairs, with bots and invites.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://fortress.beanroti.com/favicon.svg",
+      "source": "melon",
+      "service": "fortress",
+      "up": true
+    },
+    {
+      "host": "fourchess.beanroti.com",
+      "url": "https://fourchess.beanroti.com/",
+      "name": "Fourfold Chess",
+      "description": "Four-handed free-for-all chess on a 160-square crossboard.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://fourchess.beanroti.com/favicon.svg",
+      "source": "melon",
+      "service": "fourchess",
+      "up": true
+    },
+    {
+      "host": "hiashatar.beanroti.com",
+      "url": "https://hiashatar.beanroti.com/",
+      "name": "Hiashatar",
+      "description": "Mongolian chess with hia bodyguards, against a bot or a friend.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://hiashatar.beanroti.com/icon.svg",
+      "source": "melon",
+      "service": "hiashatar",
+      "up": true
+    },
+    {
+      "host": "infinite-chess.beanroti.com",
+      "url": "https://infinite-chess.beanroti.com/",
+      "name": "Infinite Chess",
+      "description": "Chess on an unbounded board, against a bot or a friend.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://infinite-chess.beanroti.com/icon.svg",
+      "source": "melon",
+      "service": "infinite-chess",
+      "up": true
+    },
+    {
+      "host": "jesonmor.beanroti.com",
+      "url": "https://jesonmor.beanroti.com/",
+      "name": "Jeson Mor",
+      "description": "The Mongolian knight race to the centre of a 9 by 9 board.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://jesonmor.beanroti.com/favicon.svg",
+      "source": "melon",
+      "service": "jesonmor",
+      "up": true
+    },
+    {
       "host": "jp-chess.beanroti.com",
       "url": "https://jp-chess.beanroti.com/",
       "name": "Shogi",
@@ -93,6 +237,18 @@
       "up": true
     },
     {
+      "host": "ko-shogi.beanroti.com",
+      "url": "https://ko-shogi.beanroti.com/",
+      "name": "Ko Shogi",
+      "description": "The 19 by 19 reconstructed shogi, against a bot or a friend.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://ko-shogi.beanroti.com/favicon.svg",
+      "source": "melon",
+      "service": "ko-shogi",
+      "up": true
+    },
+    {
       "host": "kr-chess.beanroti.com",
       "url": "https://kr-chess.beanroti.com/",
       "name": "Janggi",
@@ -102,6 +258,18 @@
       "icon": "https://kr-chess.beanroti.com/favicon.svg",
       "source": "worker",
       "service": "janggi",
+      "up": true
+    },
+    {
+      "host": "maharajah.beanroti.com",
+      "url": "https://maharajah.beanroti.com/",
+      "name": "Maharajah and the Sepoys",
+      "description": "One all-powerful piece against a full army. Play either side.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://maharajah.beanroti.com/icon-192.png",
+      "source": "melon",
+      "service": "maharajah",
       "up": true
     },
     {
@@ -126,6 +294,90 @@
       "icon": "https://my-chess.beanroti.com/favicon.svg",
       "source": "worker",
       "service": "sittuyin",
+      "up": true
+    },
+    {
+      "host": "rithmomachia.beanroti.com",
+      "url": "https://rithmomachia.beanroti.com/",
+      "name": "Rithmomachia",
+      "description": "The medieval number battle: captures by arithmetic.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://rithmomachia.beanroti.com/favicon.svg",
+      "source": "melon",
+      "service": "rithmomachia",
+      "up": true
+    },
+    {
+      "host": "senterej.beanroti.com",
+      "url": "https://senterej.beanroti.com/",
+      "name": "Senterej",
+      "description": "Historic Ethiopian chess against a bot, pass-and-play or a friend.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://senterej.beanroti.com/favicon.svg",
+      "source": "melon",
+      "service": "senterej",
+      "up": true
+    },
+    {
+      "host": "shatar.beanroti.com",
+      "url": "https://shatar.beanroti.com/",
+      "name": "Shatar",
+      "description": "Traditional Mongolian chess against the computer or a friend.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://shatar.beanroti.com/icon-192.png",
+      "source": "melon",
+      "service": "shatar",
+      "up": true
+    },
+    {
+      "host": "shatra.beanroti.com",
+      "url": "https://shatra.beanroti.com/",
+      "name": "Altai Shatra",
+      "description": "The 62-field Altai tournament game, with a field guide.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://shatra.beanroti.com/icon.svg",
+      "source": "melon",
+      "service": "shatra",
+      "up": true
+    },
+    {
+      "host": "shatranj.beanroti.com",
+      "url": "https://shatranj.beanroti.com/",
+      "name": "Shatranj",
+      "description": "Classical Persian and Arabic chess against the computer or a friend, with lessons.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://shatranj.beanroti.com/icon-192.png",
+      "source": "melon",
+      "service": "shatranj",
+      "up": true
+    },
+    {
+      "host": "suffragetto.beanroti.com",
+      "url": "https://suffragetto.beanroti.com/",
+      "name": "Suffragetto",
+      "description": "The historic two-player strategy game, against a bot or a friend.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://suffragetto.beanroti.com/favicon.svg",
+      "source": "melon",
+      "service": "suffragetto",
+      "up": true
+    },
+    {
+      "host": "tamerlane.beanroti.com",
+      "url": "https://tamerlane.beanroti.com/",
+      "name": "Tamerlane Chess",
+      "description": "Timur's great chess on an 11 by 10 board, with lessons.",
+      "category": "Games",
+      "signIn": false,
+      "icon": "https://tamerlane.beanroti.com/icon-192.png",
+      "source": "melon",
+      "service": "tamerlane",
       "up": true
     },
     {

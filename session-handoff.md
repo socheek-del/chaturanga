@@ -68,6 +68,8 @@ Three-player Chess is live on Melon port 19901 from fe0b009. Its eleven public b
 
 ## Staged releases pending DNS
 
+**Promoted 2026-12-01.** With a DNS-edit token from the owner, 21 of the stages below were made public: A records `<slug>.beanroti.com` → `185.202.236.248` (DNS only, so Caddy's automatic Let's Encrypt certificates issue and renew), Caddy routes added with `promote-route.sh` (previous Caddyfile saved as `~/caddy-proxy/Caddyfile.previous.fgDlwp`), restart policy `unless-stopped` applied, and the catalog published. Public smoke passed for all 21: desktop and mobile load without page errors, service worker, guest + WebSocket (quick match, or invite room for Fortress, Fourfold Chess and Chaturaji), and Senterej's own PWA test. Still private: **arimaa** (license no-revenue condition and announcement need owner confirmation) and **dameo** (trademark clearance open). The ports in the table are now production; keep the older rollback stages.
+
 | Product slug | Pinned revision | Loopback port | Melon stage directory | Staged browser tests |
 | --- | --- | --- | --- | --- |
 | shatranj | 9232a07 | 19897 | `~/chaturanga-release.shatranj.AUuZbW` | 6/6 |

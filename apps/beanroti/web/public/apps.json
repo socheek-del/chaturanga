@@ -427,6 +427,18 @@
       "source": "pages",
       "service": "my-wardrobe",
       "up": true
+    },
+    {
+      "host": "rednote-downloader.beanroti.com",
+      "url": "https://rednote-downloader.beanroti.com/",
+      "name": "Rednote Saver",
+      "description": "Paste a RedNote link to save its original images, videos and Live Photos.",
+      "category": "Other",
+      "signIn": false,
+      "icon": "https://rednote-downloader.beanroti.com/icon.svg",
+      "source": "melon",
+      "service": "rednote",
+      "up": true
     }
   ]
 }

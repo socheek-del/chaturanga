@@ -1,6 +1,6 @@
 {
   "project": "Chaturanga — family of chess games (Makruk, Sittuyin, Xiangqi, Shogi, Chess and Janggi live; Three-player chess live)",
-  "last_updated": "2026-11-27",
+  "last_updated": "2026-12-01",
   "rules": {
     "single_active_feature": true,
     "passing_requires_evidence": true,
@@ -4060,6 +4060,28 @@
         "2026-11-27: Read-only DNS audit from Melon found no IPv4 or IPv6 answer for this product hostname. The private stage remains available; public HTTPS/WSS, Caddy promotion and catalog publication remain blocked. No public route or catalog entry changed."
       ],
       "notes": "The source-license route is recorded: product-specific source-derived software uses AGPL-3.0-or-later; GNU's GPLv3/AGPLv3 compatibility terms allow combining it with the GPLv3 monorepo, with the AGPL network-source requirement applying to the combined program. Shared prerequisite `plat-024` passed. Preserve license notices and provide complete corresponding source prominently. No official art, branding, prose or source files were reused; no external contact was made. Classical is the official default and an established tournament edition, but no comparative usage data establishes it as the most popular variant. Implementation, full workspace verification, product build, exact-SHA CI, staged browser/PWA smoke, restart and copied-state recovery pass. Status is blocked only at public promotion because Melon resolves no DNS for `infinite-chess.beanroti.com`; keep the port-19925 stage running and do not change Caddy or the app directory until public DNS/TLS/HTTPS/WSS checks pass."
+    },
+    {
+      "id": "plat-025",
+      "product": "platform",
+      "priority": 208,
+      "area": "design",
+      "milestone": "M56",
+      "title": "Club shared design system across every game",
+      "user_visible_behavior": "Every Chaturanga game uses one mature club-green design: graphite neutrals, forest-green accent, ivory-and-green boards, Noto Sans, calm components and one shared site layout (header, home hero, mode list, footer, game/lesson/online screens). No cream, orange or yellow surfaces remain.",
+      "status": "not_started",
+      "verification": [
+        "P1: packages/ui/src/club.css provides all palette tokens and the @theme colour mapping; ui primitives restyled (8px buttons, 12px cards, no hover lift); TOKENS.md rewritten.",
+        "P2: scripts/design/club-palette.mjs with tested colour rules; `npm run lint:palette` is part of `npm run verify` and fails on orange/yellow literals without a `club-allow` reason.",
+        "P3: every app imports club.css and passes lint:palette; Noto Sans everywhere except script fonts; default board themes are Club; PWA theme colours, SVG/PNG icons and OG images updated; per-game design docs updated.",
+        "P4: shared SiteHeader, HomeHero, ModeList and SiteFooter in game-shell/ui used by every app; bespoke game screens use shared controls, player bars and dialogs.",
+        "P5: full verify, every product build and Playwright suite pass; before/after screenshot montage at 1280px and 390px reviewed for every app; WCAG AA contrast for token pairs; seat colours stay distinguishable.",
+        "P6: release per docs/MELON-RELEASE.md with production state/secret handoff for all live products; public smoke per product; app directory icons republished."
+      ],
+      "evidence": [
+        "2026-12-01: Owner chose the 'Classic club green' palette and one shared palette for all games, then asked for consistent components, design language and interface. Inventory and full plan recorded in docs/CLUB-DESIGN-PLAN.md. Draft tokens added in packages/ui/src/club.css (not yet imported by any app). No app, build or live site changed."
+      ],
+      "notes": "Implementation paused by the owner on 2026-12-01 after planning: start at P0 in docs/CLUB-DESIGN-PLAN.md. Open owner question: should apps/beanroti (app.beanroti.com) also move to Club (plan assumes no), and may editorial sub-brand names (Field Atlas, Open Plane, ...) be dropped from titles."
     }
   ]
 }

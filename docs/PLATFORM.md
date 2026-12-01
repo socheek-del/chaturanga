@@ -2,6 +2,8 @@
 
 Deployment decision, 2026-11-24. Deploy every product and the app directory to Melon over SSH. Use Cloudflare only if a documented Melon limitation prevents delivery. The existing standalone workerd origins and Caddy routing are the starting point. The rollout and release checks are in [the chess-like games roadmap](CHESS-LIKE-ROADMAP.md).
 
+Design decision, 2026-12-01. The owner replaced per-game design identities with one shared design system, "Club": a classic club-green palette (graphite neutrals, forest-green accent, ivory-and-green boards; no cream, orange or yellow), consistent UI components, one design language and one overall interface across every game. Each game keeps its own rules, piece art, lessons and languages. Plan and status: [the Club design plan](CLUB-DESIGN-PLAN.md) (`plat-025`). Where this conflicts with "Games never share one UI" below, this decision wins.
+
 Owner decisions, 2026-09-14:
 
 - One monorepo for a family of traditional strategy games. It will be renamed from `Makruk` to **`chaturanga`**, after the common ancestor of Makruk, Sittuyin, Shogi and Xiangqi.

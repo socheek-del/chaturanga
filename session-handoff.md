@@ -1,5 +1,15 @@
 # Session Handoff
 
+## Next up: Club design system (`plat-025`, owner decision 2026-12-01)
+
+The owner wants every game restyled into one shared, more mature design, "Classic club green": graphite neutrals, a forest-green `#2e5b3f` accent, ivory-and-green `#eeeed2`/`#769656` boards, Noto Sans, and calm components. Nothing cream, orange or yellow. They also want consistent UI components, design language and one overall interface. **Implementation is paused at the owner's request; only the plan is in place.**
+
+- Plan, inventory and phases P0–P6: `docs/CLUB-DESIGN-PLAN.md`. Feature: `plat-025` (not_started). Draft tokens: `packages/ui/src/club.css`, which no app imports yet.
+- Start at P0 (baseline verify plus before-screenshots), then P1 (tokens and restyled `@chaturanga/ui` primitives) and P2 (the `club-palette.mjs` migration tool and the `lint:palette` guard), before touching any app.
+- Release (P6) must hand over production state and secrets for all 28 live products per `docs/MELON-RELEASE.md`. Pushing to `main` alone changes no live site.
+- Open owner questions: should app.beanroti.com (`apps/beanroti`) move to Club (the plan assumes no)? May sub-brand names (Field Atlas, Open Plane, Number Cabinet, Field of Ochre, Meridian Table, Route atlas) be dropped from page titles?
+- `AGENTS.md` Design rule: until plat-025 lands, add no new cream, orange or yellow styling, and build new UI on the Club tokens.
+
 ## Current roadmap state (2026-11-27)
 
 **Ko Shogi (`ko-shogi-001`) is implemented and privately staged; public promotion is blocked only at DNS/TLS.** Commit `c13b307e6f2757db6b0b92466c1abc37c993e0c3` is on `main` and exact-SHA CI run `45909245372` passed. Melon stage `/home/melon/chaturanga-release.ko-shogi.HWFahS` runs on port 19926 as `chaturanga-stage-ko-shogi-19926`. The independent Field Atlas PWA, 11-lesson tutorial, 65-form atlas, six bots, saved local play, offline support and authoritative private-room Worker are built and verified. Built-stage browser smoke passed 10 checks; restart and copied-state room recovery passed, temporary recovery resources were removed and the original stage is healthy. Ko production web/Worker audit found zero vulnerabilities; the workspace install reported five aggregate findings (4 moderate, 1 high) not found in the Ko production-only audit. Melon's resolver returns no answer for `ko-shogi.beanroti.com`, so leave the stage private and keep public Caddy/catalog unchanged. Do not set `KO_SHOGI_SITE_URL` until DNS/TLS/HTTPS/WSS can pass. Dev Worker port is 8794. See `apps/ko-shogi/docs/PLAN.md`, `packages/ko-shogi/RULES.md`, `apps/ko-shogi/AGENTS.md` and Session 130 in `claude-progress.md`.

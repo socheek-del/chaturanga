@@ -71,7 +71,10 @@ broken starting state.
   available in every declared language.
 - **Deployment.** Deploy all games and the app directory on Melon via `ssh melon`. Use Cloudflare only
   when a documented Melon limitation prevents delivery. See `docs/CHESS-LIKE-ROADMAP.md`.
-- **Design.** Each game has its own design identity built on shared component primitives. Never copy
+- **Design.** One shared design system, "Club" (owner decision 2026-12-01; plan and status in
+  `docs/CLUB-DESIGN-PLAN.md`, `plat-025`): one palette, components, design language and interface for every
+  game. Until plat-025 lands, games still carry their old per-game palettes; do not add new cream, orange or
+  yellow styling, and build new UI on the Club tokens in `packages/ui/src/club.css`. Never copy
   Duolingo's look (fonts, colours, chunky buttons, zig-zag path). This is an owner decision because of legal risk.
 - **Languages per product.** Makruk is Thai (default) and English. Sittuyin is Burmese (default, Unicode
   only) and English. Every user-visible string goes through i18n keys, complete in every language the

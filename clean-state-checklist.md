@@ -1,5 +1,12 @@
 # Clean State Checklist
 
+## Club design plan handoff (2026-12-01)
+
+- [x] Owner decision recorded in `docs/PLATFORM.md` and the `AGENTS.md` Design rule; plan in `docs/CLUB-DESIGN-PLAN.md`; `plat-025` added as not_started.
+- [x] Draft `packages/ui/src/club.css` is not imported anywhere, so builds and live sites are unchanged.
+- [x] Baseline `npm run verify` run with Node 22.23.1 before handoff (result in `claude-progress.md`, Session 131).
+- [ ] Owner answers: app.beanroti.com in scope? Drop editorial sub-brand names?
+
 ## Cross-product release audit (2026-11-27)
 
 - [x] Read-only DNS checks from Melon covered all 22 active privately staged game hostnames; none resolved to an IPv4 or IPv6 address. Public Caddy routes and the app catalog remain unchanged.

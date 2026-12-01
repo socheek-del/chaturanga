@@ -1,0 +1,78 @@
+/*
+ * Club: the shared Chaturanga design system (plat-025).
+ *
+ * DRAFT (2026-12-01): no app imports this yet. See docs/CLUB-DESIGN-PLAN.md, phase P1.
+ *
+ * Every game imports this file right after Tailwind. It defines the one palette, type, radii, shadows and
+ * focus ring that the whole family uses. A game keeps its own layout and piece art, but not its own colors:
+ * game stylesheets refer to these values (directly, or through their own variables set to them).
+ *
+ * Palette: graphite neutrals, a forest-green accent, a muted slate secondary and a crimson for danger,
+ * check and red armies. No cream, orange or yellow surfaces. `npm run lint:palette` keeps it that way.
+ */
+:root {
+  --club-canvas: #f2f3f2;
+  --club-surface: #ffffff;
+  --club-surface-2: #e8ebe9;
+  --club-line: #d3d8d5;
+  --club-ink: #1c211e;
+  --club-muted: #5c6560;
+  --club-subtle: #7e8782;
+
+  --club-primary: #2e5b3f;
+  --club-primary-shadow: #224530;
+  --club-primary-soft: #dde8e0;
+  --club-secondary: #4a5a6e;
+  --club-secondary-shadow: #37455a;
+  --club-secondary-soft: #e1e6ec;
+  --club-danger: #9e2b25;
+  --club-danger-shadow: #75201b;
+  --club-danger-soft: #f4e1df;
+  --club-warning: #3f6c78;
+  --club-warning-shadow: #2f525c;
+  --club-warning-soft: #dce8eb;
+  --club-on-accent: #ffffff;
+  --club-scrim: #0f1311;
+
+  /* Boards: the tournament ivory-and-green chequer, and its highlights. */
+  --club-board-light: #eeeed2;
+  --club-board-dark: #769656;
+  --club-board-line: #4b5a4f;
+  --club-board-coordinate: #5c6560;
+  --club-board-selected: rgb(186 202 68 / 0.62);
+  --club-board-last-move: rgb(186 202 68 / 0.42);
+  --club-board-check: rgb(158 43 37 / 0.6);
+  --club-board-hint: rgb(28 33 30 / 0.32);
+
+  --club-font: 'Noto Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --club-radius-sm: 6px;
+  --club-radius: 8px;
+  --club-radius-lg: 12px;
+  --club-shadow: 0 1px 2px rgb(28 33 30 / 0.06), 0 8px 24px -16px rgb(28 33 30 / 0.22);
+  --club-focus: 0 0 0 3px rgb(46 91 63 / 0.35);
+
+  color-scheme: light;
+}
+
+@theme inline {
+  --font-serif: var(--club-font);
+  --font-display: var(--club-font);
+  --shadow-card: var(--club-shadow);
+  --radius-card: var(--club-radius-lg);
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: -0.01em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--club-primary);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--club-primary-soft);
+  color: var(--club-ink);
+}

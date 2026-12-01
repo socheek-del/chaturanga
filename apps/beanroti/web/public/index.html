@@ -132,7 +132,7 @@ fetch("/apps.json", { cache: "no-cache" })
     render();
     if (json.generatedAt) {
       const d = new Date(json.generatedAt);
-      $("foot").textContent = `List synced from Cloudflare on ${d.toLocaleDateString(undefined, { dateStyle: "medium" })}.`;
+      $("foot").textContent = `Directory updated ${d.toLocaleDateString(undefined, { dateStyle: "medium" })}.`;
     }
   })
   .catch(() => { $("count").textContent = "Could not load the app list."; });

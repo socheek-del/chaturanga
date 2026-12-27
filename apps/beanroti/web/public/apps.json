@@ -33,6 +33,18 @@
       "up": true
     },
     {
+      "host": "thai.beanroti.com",
+      "url": "https://thai.beanroti.com/",
+      "name": "Thai Listening",
+      "description": "Listen to Thai sentence by sentence, look up each word and practise with fill-in exercises.",
+      "category": "Learn",
+      "signIn": false,
+      "icon": "https://thai.beanroti.com/icons/icon.svg",
+      "source": "worker",
+      "service": "thai-listening",
+      "up": true
+    },
+    {
       "host": "bloom.beanroti.com",
       "url": "https://bloom.beanroti.com/",
       "name": "Bloom",

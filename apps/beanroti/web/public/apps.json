@@ -33,6 +33,18 @@
       "up": true
     },
     {
+      "host": "biblio.beanroti.com",
+      "url": "https://biblio.beanroti.com/",
+      "name": "Biblio",
+      "description": "Private library for books, newspapers and magazines.",
+      "category": "Personal",
+      "signIn": true,
+      "icon": "https://biblio.beanroti.com/icon.svg",
+      "source": "melon",
+      "service": "biblio",
+      "up": true
+    },
+    {
       "host": "thai.beanroti.com",
       "url": "https://thai.beanroti.com/",
       "name": "Thai Listening",

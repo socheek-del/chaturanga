@@ -69,8 +69,12 @@ broken starting state.
   isolated online storage. Games link to each other only through a "more games" section (plat-006).
 - **Tutorials.** Every game ships an interactive tutorial that teaches its selected rules and is
   available in every declared language.
-- **Deployment.** Deploy all games and the app directory on Melon via `ssh melon`. Use Cloudflare only
-  when a documented Melon limitation prevents delivery. See `docs/CHESS-LIKE-ROADMAP.md`.
+- **Deployment.** Nothing in this repository runs on Melon (owner decision 2027-01-01). GitHub Pages hosts
+  every static file and a Cloudflare Worker per product runs online play on the product's address. Follow
+  `docs/HOSTING.md`. This replaces every older note here or in a product folder that says to stage or deploy
+  on Melon.
+- **Demo addresses.** The root `README.md` lists the live demo of every game. Add or change the row, and
+  `scripts/hosting/sites.json`, in the same change that publishes or moves a game.
 - **Design.** One shared design system, "Club" (owner decision 2026-12-01; plan and status in
   `docs/CLUB-DESIGN-PLAN.md`, `plat-025`): one palette, components, design language and interface for every
   game. Until plat-025 lands, games still carry their old per-game palettes; do not add new cream, orange or
@@ -187,13 +191,14 @@ broken starting state.
   - `npm run verify`: lint, typecheck and unit tests in every workspace.
   - `npm run dev`, `npm run e2e` and `npm run build` target Makruk. Product-specific commands include
     `npm run dev:threechess`, `npm run build:threechess` and `npm run build:beanroti-apps`.
-  - Existing `npm run deploy:*` scripts target Cloudflare and are reserved for fallback.
+  - `npm run build:pages` builds every static site; `npm run deploy:worker -- <product>` deploys one
+    product's Worker (`docs/HOSTING.md`).
   - `npm run test:deep -w packages/<game>`: perft to every depth plus 400 lock-step games against ffish.
 - **License:** GPL-3.0 (public repo; Fairy-Stockfish WASM is allowed).
 - **Source control:** remote `git@github-socheek-del:socheek-del/chaturanga.git` (renamed from `Makruk`;
   the old URL redirects). Branch `main`. Conventional Commits.
-- **CI:** `.github/workflows/ci.yml` runs verify and build on main pushes and PRs. Deploy verified
-  increments to Melon and run production smoke before changing the live app directory.
+- **CI:** `.github/workflows/ci.yml` runs verify and build on main pushes and PRs.
+  `.github/workflows/pages.yml` publishes every static site on main pushes that touch one.
   `.github/workflows/strength.yml` runs a bot ladder on demand for any of the bot packages.
 
 ## Required Artifacts

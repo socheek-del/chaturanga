@@ -24,3 +24,7 @@ e2e-evidence/
 !.env.example
 .DS_Store
 *.log
+
+# Generated hosting output (scripts/hosting)
+/_site/
+apps/*/worker/.hosting/

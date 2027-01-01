@@ -1,5 +1,7 @@
 # Release on Melon
 
+> Retired on 2027-01-01. Releases follow [Hosting](HOSTING.md). This page is kept for reading old release notes.
+
 The repository’s GitHub workflow verifies and builds. Melon hosts the production services.
 
 ## Stage a new product

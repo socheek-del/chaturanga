@@ -16,7 +16,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://acedrex.beanroti.com/icon-192.png",
-      "source": "melon",
+      "source": "github-pages",
       "service": "acedrex",
       "up": true
     },
@@ -64,7 +64,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://chaturaji.beanroti.com/favicon.svg",
-      "source": "melon",
+      "source": "github-pages",
       "service": "chaturaji",
       "up": true
     },
@@ -76,7 +76,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://chaturanga.beanroti.com/icon-192.png",
-      "source": "melon",
+      "source": "github-pages",
       "service": "chaturanga",
       "up": true
     },
@@ -88,7 +88,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://chess.beanroti.com/favicon.svg",
-      "source": "worker",
+      "source": "github-pages",
       "service": "chess",
       "up": true
     },
@@ -100,7 +100,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://chu-shogi.beanroti.com/favicon.svg",
-      "source": "melon",
+      "source": "github-pages",
       "service": "chu-shogi",
       "up": true
     },
@@ -112,7 +112,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://cn-chess.beanroti.com/favicon.svg",
-      "source": "worker",
+      "source": "github-pages",
       "service": "xiangqi",
       "up": true
     },
@@ -124,7 +124,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://congo.beanroti.com/favicon.svg",
-      "source": "melon",
+      "source": "github-pages",
       "service": "congo",
       "up": true
     },
@@ -136,7 +136,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://courier.beanroti.com/icon-192.png",
-      "source": "melon",
+      "source": "github-pages",
       "service": "courier",
       "up": true
     },
@@ -148,7 +148,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://crazyhouse.beanroti.com/favicon.svg",
-      "source": "melon",
+      "source": "github-pages",
       "service": "crazyhouse",
       "up": true
     },
@@ -184,7 +184,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://fortress.beanroti.com/favicon.svg",
-      "source": "melon",
+      "source": "github-pages",
       "service": "fortress",
       "up": true
     },
@@ -196,7 +196,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://fourchess.beanroti.com/favicon.svg",
-      "source": "melon",
+      "source": "github-pages",
       "service": "fourchess",
       "up": true
     },
@@ -208,7 +208,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://hiashatar.beanroti.com/icon.svg",
-      "source": "melon",
+      "source": "github-pages",
       "service": "hiashatar",
       "up": true
     },
@@ -220,7 +220,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://infinite-chess.beanroti.com/icon.svg",
-      "source": "melon",
+      "source": "github-pages",
       "service": "infinite-chess",
       "up": true
     },
@@ -232,7 +232,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://jesonmor.beanroti.com/favicon.svg",
-      "source": "melon",
+      "source": "github-pages",
       "service": "jesonmor",
       "up": true
     },
@@ -244,7 +244,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://jp-chess.beanroti.com/favicon.svg",
-      "source": "worker",
+      "source": "github-pages",
       "service": "shogi",
       "up": true
     },
@@ -256,7 +256,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://ko-shogi.beanroti.com/favicon.svg",
-      "source": "melon",
+      "source": "github-pages",
       "service": "ko-shogi",
       "up": true
     },
@@ -268,7 +268,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://kr-chess.beanroti.com/favicon.svg",
-      "source": "worker",
+      "source": "github-pages",
       "service": "janggi",
       "up": true
     },
@@ -292,7 +292,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://maharajah.beanroti.com/icon-192.png",
-      "source": "melon",
+      "source": "github-pages",
       "service": "maharajah",
       "up": true
     },
@@ -316,7 +316,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://my-chess.beanroti.com/favicon.svg",
-      "source": "worker",
+      "source": "github-pages",
       "service": "sittuyin",
       "up": true
     },
@@ -328,7 +328,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://rithmomachia.beanroti.com/favicon.svg",
-      "source": "melon",
+      "source": "github-pages",
       "service": "rithmomachia",
       "up": true
     },
@@ -340,7 +340,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://senterej.beanroti.com/favicon.svg",
-      "source": "melon",
+      "source": "github-pages",
       "service": "senterej",
       "up": true
     },
@@ -352,7 +352,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://shatar.beanroti.com/icon-192.png",
-      "source": "melon",
+      "source": "github-pages",
       "service": "shatar",
       "up": true
     },
@@ -364,7 +364,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://shatra.beanroti.com/icon.svg",
-      "source": "melon",
+      "source": "github-pages",
       "service": "shatra",
       "up": true
     },
@@ -376,7 +376,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://shatranj.beanroti.com/icon-192.png",
-      "source": "melon",
+      "source": "github-pages",
       "service": "shatranj",
       "up": true
     },
@@ -388,7 +388,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://suffragetto.beanroti.com/favicon.svg",
-      "source": "melon",
+      "source": "github-pages",
       "service": "suffragetto",
       "up": true
     },
@@ -400,7 +400,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://tamerlane.beanroti.com/icon-192.png",
-      "source": "melon",
+      "source": "github-pages",
       "service": "tamerlane",
       "up": true
     },
@@ -412,7 +412,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://th-chess.beanroti.com/favicon.svg",
-      "source": "worker",
+      "source": "github-pages",
       "service": "makruk",
       "up": true
     },
@@ -424,7 +424,7 @@
       "category": "Games",
       "signIn": false,
       "icon": "https://three-player-chess.beanroti.com/favicon.svg",
-      "source": "worker",
+      "source": "github-pages",
       "service": "three-player-chess",
       "up": true
     },

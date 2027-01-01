@@ -1,6 +1,8 @@
 # Chaturanga platform plan
 
-Deployment decision, 2026-11-24. Deploy every product and the app directory to Melon over SSH. Use Cloudflare only if a documented Melon limitation prevents delivery. The existing standalone workerd origins and Caddy routing are the starting point. The rollout and release checks are in [the chess-like games roadmap](CHESS-LIKE-ROADMAP.md).
+Deployment decision, 2027-01-01. Every product and the app directory run on GitHub Pages and Cloudflare, not on Melon. See [Hosting](HOSTING.md). The 2026-11-24 decision below is history.
+
+Deployment decision, 2026-11-24 (superseded). Deploy every product and the app directory to Melon over SSH. Use Cloudflare only if a documented Melon limitation prevents delivery. The existing standalone workerd origins and Caddy routing are the starting point. The rollout and release checks are in [the chess-like games roadmap](CHESS-LIKE-ROADMAP.md).
 
 Design decision, 2026-12-01. The owner replaced per-game design identities with one shared design system, "Club": a classic club-green palette (graphite neutrals, forest-green accent, ivory-and-green boards; no cream, orange or yellow), consistent UI components, one design language and one overall interface across every game. Each game keeps its own rules, piece art, lessons and languages. Plan and status: [the Club design plan](CLUB-DESIGN-PLAN.md) (`plat-025`). Where this conflicts with "Games never share one UI" below, this decision wins.
 

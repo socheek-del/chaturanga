@@ -63,10 +63,46 @@ Each game has its own site, look and language. No ads, no accounts, and nothing 
 **[장기 · Janggi][janggi]** — Korean chess. Cannons must jump to move, you may pass, and points settle what
 checkmate does not. Korean · English — [about this game](apps/janggi/README.md)
 
-More games may follow.
-
 **[Three-player chess][threechess]** — a three-seat 91-cell hexagonal board, built for three people sharing one
 device. English — [about this game](apps/threechess/README.md)
+
+## Play every game
+
+Every game in this repository with its live demo. The [app directory](https://app.beanroti.com) lists them
+too.
+
+| Game | What it is | Demo |
+| --- | --- | --- |
+| [Altai Shatra](apps/shatra/README.md) | The 62-field Altai tournament game, with a field guide. | [shatra.beanroti.com](https://shatra.beanroti.com) |
+| [Chaturaji](apps/chaturaji/README.md) | The historic four-player dice game, around one board or with bots. | [chaturaji.beanroti.com](https://chaturaji.beanroti.com) |
+| Chaturanga | The two-player Indian ancestor of chess, against the computer or a friend. | [chaturanga.beanroti.com](https://chaturanga.beanroti.com) |
+| [Chess](apps/chess/README.md) | Play chess against six computer levels or a friend, with 16 lessons. | [chess.beanroti.com](https://chess.beanroti.com) |
+| [Chu Shogi](apps/chu-shogi/README.md) | Japanese chess on a 12 by 12 board, with lessons. | [chu-shogi.beanroti.com](https://chu-shogi.beanroti.com) |
+| [Congo](apps/congo/README.md) | Chess of the river: lions, crocodiles and a drowning river. | [congo.beanroti.com](https://congo.beanroti.com) |
+| Courier Chess | The medieval German game on a 12 by 8 board, with lessons. | [courier.beanroti.com](https://courier.beanroti.com) |
+| [Crazyhouse](apps/crazyhouse/README.md) | Chess where captured pieces come back into play. | [crazyhouse.beanroti.com](https://crazyhouse.beanroti.com) |
+| [Fortress Chess](apps/fortress/README.md) | Four players in two allied pairs, with bots and invites. | [fortress.beanroti.com](https://fortress.beanroti.com) |
+| [Fourfold Chess](apps/fourchess/README.md) | Four-handed free-for-all chess on a 160-square crossboard. | [fourchess.beanroti.com](https://fourchess.beanroti.com) |
+| Grande Acedrex | Alfonso X's 12 by 12 medieval chess, against the computer or a friend. | [acedrex.beanroti.com](https://acedrex.beanroti.com) |
+| [Hiashatar](apps/hiashatar/README.md) | Mongolian chess with hia bodyguards, against a bot or a friend. | [hiashatar.beanroti.com](https://hiashatar.beanroti.com) |
+| [Infinite Chess](apps/infinite-chess/README.md) | Chess on an unbounded board, against a bot or a friend. | [infinite-chess.beanroti.com](https://infinite-chess.beanroti.com) |
+| [Janggi](apps/janggi/README.md) | Korean chess against the computer or a friend, with lessons. | [kr-chess.beanroti.com](https://kr-chess.beanroti.com) |
+| [Jeson Mor](apps/jesonmor/README.md) | The Mongolian knight race to the centre of a 9 by 9 board. | [jesonmor.beanroti.com](https://jesonmor.beanroti.com) |
+| [Ko Shogi](apps/ko-shogi/README.md) | The 19 by 19 reconstructed shogi, against a bot or a friend. | [ko-shogi.beanroti.com](https://ko-shogi.beanroti.com) |
+| Maharajah and the Sepoys | One all-powerful piece against a full army. Play either side. | [maharajah.beanroti.com](https://maharajah.beanroti.com) |
+| [Makruk](apps/makruk/README.md) | Thai chess against the computer or a friend, with lessons. | [th-chess.beanroti.com](https://th-chess.beanroti.com) |
+| [Rithmomachia](apps/rithmomachia/README.md) | The medieval number battle: captures by arithmetic. | [rithmomachia.beanroti.com](https://rithmomachia.beanroti.com) |
+| [Senterej](apps/senterej/README.md) | Historic Ethiopian chess against a bot, pass-and-play or a friend. | [senterej.beanroti.com](https://senterej.beanroti.com) |
+| Shatar | Traditional Mongolian chess against the computer or a friend. | [shatar.beanroti.com](https://shatar.beanroti.com) |
+| Shatranj | Classical Persian and Arabic chess against the computer or a friend, with lessons. | [shatranj.beanroti.com](https://shatranj.beanroti.com) |
+| [Shogi](apps/shogi/README.md) | Japanese chess against the computer or a friend, with lessons. | [jp-chess.beanroti.com](https://jp-chess.beanroti.com) |
+| [Sittuyin](apps/sittuyin/README.md) | Burmese chess against the computer or a friend, with lessons. | [my-chess.beanroti.com](https://my-chess.beanroti.com) |
+| Suffragetto | The historic two-player strategy game, against a bot or a friend. | [suffragetto.beanroti.com](https://suffragetto.beanroti.com) |
+| Tamerlane Chess | Timur's great chess on an 11 by 10 board, with lessons. | [tamerlane.beanroti.com](https://tamerlane.beanroti.com) |
+| [Three-player chess](apps/threechess/README.md) | Learn the hex board, play two bots, share one screen, or invite two friends online. | [three-player-chess.beanroti.com](https://three-player-chess.beanroti.com) |
+| [Xiangqi](apps/xiangqi/README.md) | Chinese chess against the computer or a friend, with lessons. | [cn-chess.beanroti.com](https://cn-chess.beanroti.com) |
+
+Two more games are built but have no public demo yet: [Arimaa](apps/arimaa) and [Dameo](apps/dameo).
 
 ## What you get
 

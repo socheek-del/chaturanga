@@ -6,7 +6,7 @@ import tseslint from 'typescript-eslint';
 
 export default defineConfig(
   // An app's public folder holds static files served as they are (a vendored engine build among them): not our source.
-  { ignores: ['**/dist/**', '**/.wrangler/**', '**/node_modules/**', '**/coverage/**', 'apps/*/web/public/**'] },
+  { ignores: ['**/dist/**', '**/.wrangler/**', 'apps/*/worker/.hosting/**', '_site/**', '**/node_modules/**', '**/coverage/**', 'apps/*/web/public/**'] },
   js.configs.recommended,
   tseslint.configs.recommended,
   {
